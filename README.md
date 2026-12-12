@@ -1,0 +1,23 @@
+# Teste (`theme_teste`)
+
+A Moodle 5.3+ LTS `theme` plugin scaffolded with [`kartinov/moodleartisan`](https://github.com/Kartinov/moodleartisan).
+
+- **Component:** `theme_teste`
+- **Path:** `public/theme/teste`
+- **Architecture Mode:** `none`
+- **Generator Tier:** `tier1`
+- **Requirements:** Moodle 5.3+ LTS (`2026100500`), PHP 8.3+
+- **License:** GNU GPL v3 or later
+
+## Installation
+
+1. Ensure the plugin directory is located at `public/theme/teste`.
+2. Run Moodle's CLI upgrade and purge caches:
+   ```bash
+   php admin/cli/upgrade.php --non-interactive
+   php admin/cli/purge_caches.php
+   ```
+
+## Architecture & AI Rules
+
+See [`AGENTS.md`](./AGENTS.md) for the full layered architecture contract, strict boundaries, security conventions, and verification commands.

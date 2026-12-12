@@ -1,0 +1,12 @@
+/**
+ * Scoped styles for theme_teste.
+ *
+ * @package    theme_teste
+ * @copyright  2026 Dimche Kartinov <dimchekartinov@gmail.com>
+ * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
+
+// Add scoped custom styles appended after Boost core SCSS.
+.theme-teste-banner {
+    border-radius: var(--bs-border-radius, 0.5rem);
+}
